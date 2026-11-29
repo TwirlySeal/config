@@ -13,6 +13,7 @@
 
 {{- if ne .chezmoi.os "windows" }}
 Documents # PowerShell
+.config/registry-tweaks.reg
 {{- end }}
 
 {{- if ne .chezmoi.os "linux" }}
