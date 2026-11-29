@@ -11,6 +11,10 @@
 .config/gh
 {{- end }}
 
+{{- if ne .chezmoi.os "windows" }}
+Documents # PowerShell
+{{- end }}
+
 {{- if ne .chezmoi.os "linux" }}
 .config/hypr
 .config/yazi
